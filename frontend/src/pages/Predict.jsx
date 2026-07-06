@@ -59,9 +59,17 @@ export default function Predict() {
       const res = await predict(loc)
       setResult(res.data)
       setTimeout(() => document.getElementById('results')?.scrollIntoView({behavior:'smooth'}), 80)
-    } catch(e) {
-      setError(e?.response?.data?.detail || 'Backend not running. Start with: python -m uvicorn main:app --reload --port 8000')
-    } finally { setLoading(false) }
+    } catch (e) {
+  console.log("FULL ERROR:", e);
+  console.log("RESPONSE:", e.response);
+  console.log("DATA:", e.response?.data);
+
+  setError(
+    JSON.stringify(e.response?.data) ||
+    e.message ||
+    "Unknown error"
+  );
+} finally { setLoading(false) }
   }
 
   const riskColor = result ? RISK_COLOR[result.risk_level] : 'var(--accent)'
