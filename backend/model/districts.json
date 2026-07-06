@@ -1,0 +1,4027 @@
+[
+  {
+    "district": "24 PARGANAS NORTH",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "24 PARGANAS SOUTH",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "A and N ISLANDS",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "ADILABAD",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AGRA",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AHMEDABAD COMMR.",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AHMEDABAD RURAL",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AHMEDNAGAR",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AHWA-DANG",
+    "state": "GUJARAT",
+    "risk": "LOW"
+  },
+  {
+    "district": "AIZAWL",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "AJMER",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AKOLA",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ALAPUZHA",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ALIGARH",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ALIRAJPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ALLAHABAD",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ALMORA",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "ALWAR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AMBALA",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AMBALA RURAL",
+    "state": "HARYANA",
+    "risk": "LOW"
+  },
+  {
+    "district": "AMBALA URBAN",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AMBEDKAR NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "AMRAVATI COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AMRAVATI RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "AMRELI",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AMRITSAR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AMRITSAR RURAL",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "ANAND",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ANANTAPUR",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ANANTNAG",
+    "state": "JAMMU & KASHMIR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ANDAMAN",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "ANGUL",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ANJAW",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "ANUPPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ARARIA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ARIYALUR",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ARWAL",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "ASANSOL",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ASHOK NAGAR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AURAIYA",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "AURANGABAD",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AURANGABAD COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AURANGABAD RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "AWANTIPORA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "AZAMGARH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BADAUN",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BADDIPOLICEDIST",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BAGAHA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BAGALKOT",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BAGESHWAR",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "BAGHPAT",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BAHRAICH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BAKSA",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "BALAGHAT",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BALASORE",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BALLIA",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BALOD",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BALODA BAZAR",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BALRAMPUR",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BALRAMPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BANDA",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BANDIPORA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "BANGALORE COMMR.",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BANGALORE RURAL",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BANKA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BANKURA",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BANSWARA",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARABANKI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARAGARH",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARAMULLA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARAN",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BAREILLY",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BARMER",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARNALA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "BARPETA",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BARWANI",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BASKA",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "BASTI",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BATALA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "BDN CP",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BEED",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BEGUSARAI",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BELGAUM",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BELLARY",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BEMETARA",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BERHAMPUR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BETTIAH",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BETUL",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHABHUA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHADRAK",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHAGALPUR",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHANDARA",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHARATPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHARUCH",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHATINDA",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHAVNAGAR",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHILWARA",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHIM NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHIND",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHIWANI",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BHOJPUR",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BHOPAL",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BIDAR",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BIEO",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "BIJAPUR",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BIJNOR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BIKANER",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BILASPUR",
+    "state": "CHHATTISGARH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BILASPUR",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BIRBHUM",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BISHNUPUR",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "BIZAPUR",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "BKP CP",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BOKARO",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BOLANGIR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BONGAIGAON",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "BORDER",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "BORDER DISTRICT",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "BOUDH",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "BUDGAM",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "BULANDSHAHAR",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BULDHANA",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BUNDI",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BURDWAN",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "BURHANPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "BUXAR",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "C.I.D.",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "CACHAR",
+    "state": "ASSAM",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CAR",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "CAW",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "CBCID",
+    "state": "KERALA",
+    "risk": "LOW"
+  },
+  {
+    "district": "CBPURA",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CENTRAL",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHAIBASA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHAMARAJNAGAR",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CHAMBA",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHAMOLI",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHAMPAWAT",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHAMPHAI",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHANDEL",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHANDIGARH",
+    "state": "CHANDIGARH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHANDOLI",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHANDRAPUR",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHANGLANG",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHATRA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHENGAI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHENNAI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHENNAISUBURBAN",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHHATARPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHHINDWARA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHICKMAGALUR",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CHIRANG",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHITRADURGA",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHITRAKOOT DHAM",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHITTOOR",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHITTORGARH",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CHURACHANDPUR",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CHURU",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CID",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "CID",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CID CRIME",
+    "state": "GUJARAT",
+    "risk": "LOW"
+  },
+  {
+    "district": "COIMBATORE RURAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "COIMBATORE URBAN",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "COOCHBEHAR",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CP AMRITSAR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CP JALANDHAR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CP LUDHIANA",
+    "state": "PUNJAB",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CRIME BRANCH",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "CRIME JAMMU",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CRIME KASHMIR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CRIME SRINAGAR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "CSM NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "CUDDALORE",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CUDDAPAH",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CUTTACK",
+    "state": "ODISHA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "CYBERABAD",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "D and N HAVELI",
+    "state": "D & N HAVELI",
+    "risk": "LOW"
+  },
+  {
+    "district": "DAHOD",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DAKSHIN DINAJPUR",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DAKSHIN KANNADA",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DAMAN",
+    "state": "DAMAN & DIU",
+    "risk": "LOW"
+  },
+  {
+    "district": "DAMOH",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DANTEWARA",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "DARBHANGA",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DARJEELING",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DARRANG",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DATIYA",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DAUSA",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DAVANAGERE",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DCP BBSR",
+    "state": "ODISHA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DCP CTC",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DEHRADUN",
+    "state": "UTTARAKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DEOGARH",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "DEOGHAR",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DEORIA",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DEWAS",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DHALAI",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "DHAMTARI",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DHANBAD",
+    "state": "JHARKHAND",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DHAR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DHARMAPURI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DHARWAD COMMR.",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DHARWAD RURAL",
+    "state": "KARNATAKA",
+    "risk": "LOW"
+  },
+  {
+    "district": "DHEMAJI",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "DHENKANAL",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DHOLPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DHUBRI",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DHULE",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DIBANG VALLEY",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "DIBRUGARH",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DIMAPUR",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "DINDIGUL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "DINDORI",
+    "state": "MADHYA PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "DIU",
+    "state": "DAMAN & DIU",
+    "risk": "LOW"
+  },
+  {
+    "district": "DODA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "DUMKA",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DUNGARPUR",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "DURG",
+    "state": "CHHATTISGARH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "EAST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "EAST",
+    "state": "SIKKIM",
+    "risk": "LOW"
+  },
+  {
+    "district": "EAST GODAVARI",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "EOW",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "ERNAKULAM",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ERNAKULAM COMMR.",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ERNAKULAM RURAL",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ERODE",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ETAH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ETAWAH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FAIZABAD",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FARIDABAD",
+    "state": "HARYANA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "FARIDKOT",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "FATEHABAD",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FATEHGARH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FATEHGARH SAHIB",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "FATEHPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FAZILKA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "FEROZEPUR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FEROZPUR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "FIROZABAD",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "G.R.P",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "G.R.P. AJMER",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P. JODHPUR",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.AJMER",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "G.R.P.JODHPUR",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "GADAG",
+    "state": "KARNATAKA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GADCHIROLI",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GAJAPATI",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GANDERBAL",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "GANDHINAGAR",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GANGANAGAR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GANJAM",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GARHWA",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GARIYABAND",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "GARO HILLS EAST",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GARO HILLS SOUTH",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GARO HILLS WEST",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GAUTAMBUDH NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GAYA",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GHAZIABAD",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GHAZIPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "GIRIDIH",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GOALPARA",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GODDA",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GOLAGHAT",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GOMATI",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GONDA",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GONDIA",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GOPALGANJ",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GORAKHPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "GRP",
+    "state": "HARYANA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GRP",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "GRP RAIPUR",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "GULBARGA",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GUMLA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "GUNA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GUNTUR",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GUNTUR URBAN",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GURDASPUR",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "GURGAON",
+    "state": "HARYANA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GUWAHATI CITY",
+    "state": "ASSAM",
+    "risk": "HIGH"
+  },
+  {
+    "district": "GWALIOR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HAILAKANDI",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "HAMIRPUR",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "HAMIRPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "HAMREN",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "HANDWARA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "HANUMANGARH",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HARDA",
+    "state": "MADHYA PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "HARDOI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HARIDWAR",
+    "state": "UTTARAKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HASSAN",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HATHRAS",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HAVERI",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HAZARIBAGH",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HIMATNAGAR",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HINGOLI",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HISSAR",
+    "state": "HARYANA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HOOGHLY",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HOSHANGABAD",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HOSHIARPUR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HOWRAH",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "HOWRAH CITY",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "HOWRAH G.R.P.",
+    "state": "WEST BENGAL",
+    "risk": "LOW"
+  },
+  {
+    "district": "HYDERABAD CITY",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "I.G.I. AIRPORT",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "IDUKKI",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "IGI AIRPORT",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "IMPHAL EAST",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "IMPHAL WEST",
+    "state": "MANIPUR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "IMPHAL(EAST)",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "IMPHAL(WEST)",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "INDORE",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "J.P.NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JABALPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAGATSINGHPUR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JAGDALPUR",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JAGRAON",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "JAINTIA HILLS",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "JAIPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAIPUR EAST",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAIPUR NORTH",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAIPUR RURAL",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAIPUR SOUTH",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAIPUR WEST",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAISALMER",
+    "state": "RAJASTHAN",
+    "risk": "LOW"
+  },
+  {
+    "district": "JAJPUR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALANDHAR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALANDHAR RURAL",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALAUN",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALGAON",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JALNA",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALORE",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JALPAIGURI",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAMMU",
+    "state": "JAMMU & KASHMIR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAMNAGAR",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAMSHEDPUR",
+    "state": "JHARKHAND",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JAMTARA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "JAMUI",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JANJGIR",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JASHPUR",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "JAUNPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JEHANABAD",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JHABUA",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JHAJJAR",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JHALAWAR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JHANSI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JHARGRAM",
+    "state": "WEST BENGAL",
+    "risk": "LOW"
+  },
+  {
+    "district": "JHARSUGUDA",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JHUNJHUNU",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JIND",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JODHPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JODHPUR CITY",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "JODHPUR EAST",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JODHPUR RURAL",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JODHPUR WEST",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JORHAT",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "JUNAGADH",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "K.G.F.",
+    "state": "KARNATAKA",
+    "risk": "LOW"
+  },
+  {
+    "district": "K/KUMEY",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KABIRDHAM",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KAITHAL",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KALAHANDI",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KAMENG EAST",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KAMENG WEST",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KAMRUP",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KANCHIPURAM",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KANDHAMAL",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "KANGRA",
+    "state": "HIMACHAL PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KANKER",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KANNAUJ",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KANNUR",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KANPUR DEHAT",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KANPUR NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KANSHIRAM NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KANYAKUMARI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KAPURTHALA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "KARAIKAL",
+    "state": "PUDUCHERRY",
+    "risk": "LOW"
+  },
+  {
+    "district": "KARAULI",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KARBI ANGLONG",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "KARGIL",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KARIMGANJ",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KARIMNAGAR",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KARNAL",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KARUR",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KASARGOD",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KATHUA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KATIHAR",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KATNI",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KAUSHAMBI",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KAWARDHA",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KENDRAPARA",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KEONJHAR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KHAGARIA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KHAMMAM",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KHANDWA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KHANNA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHARAGPUR G.R.P.",
+    "state": "WEST BENGAL",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHARGON",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KHASI HILLS EAST",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHASI HILLS WEST",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHEDA NORTH",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KHIRI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KHOWAI",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHUNTI",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "KHURDA",
+    "state": "ODISHA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KINNAUR",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KIPHIRE",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "KISHANGANJ",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KISHTWAR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KODAGU",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KODERMA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "KOHIMA",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "KOKRAJHAR",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KOLAR",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KOLASIB",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "KOLHAPUR",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOLKATA",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOLLAM",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOLLAM COMMR.",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOLLAM RURAL",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KONDAGAON",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KOPPAL",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KORAPUT",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KORBA",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KORIYA",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KOTA",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOTA CITY",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOTA RURAL",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KOTTAYAM",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOZHIKODE",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOZHIKODE COMMR.",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KOZHIKODE RURAL",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KRISHNA",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KRISHNAGIRI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KULGAM",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KULLU",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "KUPWARA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "KURNOOL",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KURUKSHETRA",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KUSHI NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KUTCH",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "KUTCH (EAST(G))",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "KUTCH (WEST-BHUJ)",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "LAHAUL-SPITI",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "LAKHIMPUR",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "LAKHISARAI",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "LAKSHADWEEP",
+    "state": "LAKSHADWEEP",
+    "risk": "LOW"
+  },
+  {
+    "district": "LALITPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "LATEHAR",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "LATUR",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "LAWNGTLAI",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "LEH",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "LOHARDAGGA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "LOHIT",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "LONGLENG",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "LUCKNOW",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "LUDHIANA",
+    "state": "PUNJAB",
+    "risk": "HIGH"
+  },
+  {
+    "district": "LUDHIANA RURAL",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "LUNGLEI",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "MADHEPURA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MADHUBANI",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MADURAI RURAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MADURAI URBAN",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MAHABOOBNAGAR",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MAHARAJGANJ",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "MAHASAMUND",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MAHENDRAGARH",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MAHOBA",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "MAINPURI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MAJITHA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "MALAPPURAM",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MALDA",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MALKANGIR",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "MAMIT",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "MANDI",
+    "state": "HIMACHAL PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MANDLA",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MANDSAUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MANDYA",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MANGALORE CITY",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MANSA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "MATHURA",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MAU",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "MAYURBHANJ",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MEDAK",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MEERUT",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MEHSANA",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MEWAT",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MIDNAPUR",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MIRZAPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "MOGA",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "MOKOKCHUNG",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "MON",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "MORADABAD",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MORENA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MORIGAON",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "MOTIHARI",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MUKTSAR",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "MUMBAI",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MUMBAI COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MUNGELI",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "MUNGER",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MURSHIDABAD",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MUZAFFARPUR",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "MYSORE COMMR.",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "MYSORE RURAL",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "N.C.HILLS",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "NADIA",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAGAON",
+    "state": "ASSAM",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAGAPATTINAM",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAGAUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAGPUR COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAGPUR RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAINITAL",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "NALANDA",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NALBARI",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NALGONDA",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAMAKKAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NANDED",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NANDURBAR",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NARAYANPUR",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "NARMADA",
+    "state": "GUJARAT",
+    "risk": "LOW"
+  },
+  {
+    "district": "NARSINGHPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NASIK COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NASIK RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAUGACHIA",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "NAVI MUMBAI",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NAVSARI",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NAWADAH",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NAWAN SHAHR",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "NAYAGARH",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "NEEMUCH",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NELLORE",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NEW DELHI",
+    "state": "DELHI UT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NICOBAR",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "NILGIRIS",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NIZAMABAD",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NORTH",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "NORTH",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NORTH",
+    "state": "SIKKIM",
+    "risk": "LOW"
+  },
+  {
+    "district": "NORTH",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "NORTH EAST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NORTH GOA",
+    "state": "GOA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "NORTH WEST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NORTH-EAST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NORTH-WEST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "NOWRANGPUR",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "NUAPADA",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "OSMANABAD",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "OUTER",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PAKUR",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "PALAKKAD",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PALAMU",
+    "state": "JHARKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PALANPUR",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PALI",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PALWAL",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PANCHKULA",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PANCHMAHAL",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PANCHSHIL NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PANIPAT",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PANNA",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PAPUM PARE",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "PARBHANI",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PASCHIM MIDNAPUR",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PATAN",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PATHANAMTHITTA",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PATHANKOT",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "PATIALA",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PATNA",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PAURI GARHWAL",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "PERAMBALUR",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PEREN",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "PHEK",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "PILIBHIT",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PITHORAGARH",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "PONDICHERRY",
+    "state": "PUDUCHERRY",
+    "risk": "HIGH"
+  },
+  {
+    "district": "POONCH",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "PORBANDAR",
+    "state": "GUJARAT",
+    "risk": "LOW"
+  },
+  {
+    "district": "PRABUDDH NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PRAKASHAM",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PRATAPGARH",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PRATAPGARH",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PUDUCHERRY",
+    "state": "PUDUCHERRY",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PUDUKOTTAI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PULWAMA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "PUNE COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PUNE RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PURAB MIDNAPUR",
+    "state": "WEST BENGAL",
+    "risk": "HIGH"
+  },
+  {
+    "district": "PURI",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PURNEA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "PURULIA",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "R.P.O.",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAIBAREILLY",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAICHUR",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAIGAD",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAIGARH",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAILWAYS",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS",
+    "state": "KARNATAKA",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS",
+    "state": "KERALA",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS JAMMU",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS KASHMIR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS KATRA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAILWAYS KMR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAIPUR",
+    "state": "CHHATTISGARH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAISEN",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAJAHMUNDRY",
+    "state": "ANDHRA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAJGARH",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAJKOT COMMR.",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAJKOT RURAL",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAJNANDGAON",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAJOURI",
+    "state": "JAMMU & KASHMIR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAJSAMAND",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAMABAI NAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAMANAGAR",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAMBAN",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAMGARH",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "RAMNATHAPURAM",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RAMPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RANCHI",
+    "state": "JHARKHAND",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RANGA REDDY",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RATLAM",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "RATNAGIRI",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RAYAGADA",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "REASI",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "REWA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "REWARI",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RI-BHOI",
+    "state": "MEGHALAYA",
+    "risk": "LOW"
+  },
+  {
+    "district": "ROHTAK",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "ROHTAS",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ROPAR",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "ROURKELA",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "RUDRA PRAYAG",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "RURAL",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "S.T.F.",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "SAGAR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SAHARANPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SAHARSA",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SAHEBGANJ",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "SAIHA",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "SALEM RURAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SALEM URBAN",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SAMASTIPUR",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SAMBA",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SAMBALPUR",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SANGLI",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SANGRUR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SANT KABIRNAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SARAIKELA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "SARAN",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SARGUJA",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SAS NGR",
+    "state": "PUNJAB",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SATARA",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SATNA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SAWAI MADHOPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SBS NAGAR",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "SEALDAH G.R.P.",
+    "state": "WEST BENGAL",
+    "risk": "LOW"
+  },
+  {
+    "district": "SENAPATI",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SEONI",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SERCHHIP",
+    "state": "MIZORAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "SHAHDOL",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SHAHJAHANPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SHAJAPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SHEIKHPURA",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SHEOHAR",
+    "state": "BIHAR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SHEOPUR",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SHIMLA",
+    "state": "HIMACHAL PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SHIMOGA",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SHIVPURI",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SHOPIAN",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SHRAWASTI",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIANG EAST",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIANG UPPER",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIANG WEST",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIBSAGAR",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SIDHARTHNAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIDHI",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SIHORE",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SIKAR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SILIGURI G.R.P.",
+    "state": "WEST BENGAL",
+    "risk": "LOW"
+  },
+  {
+    "district": "SILIGURI_PC",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SIMDEGA",
+    "state": "JHARKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "SINDHUDURG",
+    "state": "MAHARASHTRA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SINGRAULI",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SIPAHIJALA",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIRMAUR",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SIROHI",
+    "state": "RAJASTHAN",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SIRSA",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SITAMARHI",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SITAPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SIVAGANGAI",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SIWAN",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SOLAN",
+    "state": "HIMACHAL PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SOLAPUR COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SOLAPUR RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SONBHADRA",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SONEPUR",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SONIPAT",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SONITPUR",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SOPORE",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "SOUTH",
+    "state": "A & N ISLANDS",
+    "risk": "LOW"
+  },
+  {
+    "district": "SOUTH",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SOUTH",
+    "state": "SIKKIM",
+    "risk": "LOW"
+  },
+  {
+    "district": "SOUTH",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SOUTH GOA",
+    "state": "GOA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SOUTH WEST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SOUTH-EAST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SOUTH-WEST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SPL CELL",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "SRIKAKULAM",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SRINAGAR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SRP(CUTTACK)",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "SRP(ROURKELA)",
+    "state": "ODISHA",
+    "risk": "LOW"
+  },
+  {
+    "district": "ST.RAVIDASNAGAR",
+    "state": "UTTAR PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "STF",
+    "state": "DELHI UT",
+    "risk": "LOW"
+  },
+  {
+    "district": "SUBANSIRI LOWER",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SUBANSIRI UPPER",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SUKMA",
+    "state": "CHHATTISGARH",
+    "risk": "LOW"
+  },
+  {
+    "district": "SULTANPUR",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SUNDARGARH",
+    "state": "ODISHA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SUPAUL",
+    "state": "BIHAR",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SURAJPUR",
+    "state": "CHHATTISGARH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SURAT COMMR.",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "SURAT RURAL",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "SURENDRANAGAR",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "TAMENGLONG",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "TAPI",
+    "state": "GUJARAT",
+    "risk": "LOW"
+  },
+  {
+    "district": "TARN TARAN",
+    "state": "PUNJAB",
+    "risk": "LOW"
+  },
+  {
+    "district": "TAWANG",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "TEHRI GARHWAL",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "THANE COMMR.",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THANE RURAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THANJAVUR",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THENI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THIRUNELVELI RURAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THIRUNELVELI URBAN",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "THIRUVALLUR",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THIRUVANNAMALAI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THIRUVARUR",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THOOTHUGUDI",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THOUBAL",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "THRISSUR",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THRISSUR COMMR.",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "THRISSUR RURAL",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TIKAMGARH",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TINSUKIA",
+    "state": "ASSAM",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "TIRAP",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "TIRUPATHI URBAN",
+    "state": "ANDHRA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "TIRUPPUR",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TONK",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TRICHY RURAL",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TRICHY URBAN",
+    "state": "TAMIL NADU",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "TRIVANDRUM",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TRIVANDRUM COMMR.",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TRIVANDRUM RURAL",
+    "state": "KERALA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "TUENSANG",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "TUMKUR",
+    "state": "KARNATAKA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "UDAIPUR",
+    "state": "RAJASTHAN",
+    "risk": "HIGH"
+  },
+  {
+    "district": "UDALGURI",
+    "state": "ASSAM",
+    "risk": "LOW"
+  },
+  {
+    "district": "UDHAMPUR",
+    "state": "JAMMU & KASHMIR",
+    "risk": "LOW"
+  },
+  {
+    "district": "UDHAMSINGH NAGAR",
+    "state": "UTTARAKHAND",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UDUPI",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UJJAIN",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "UKHRUL",
+    "state": "MANIPUR",
+    "risk": "LOW"
+  },
+  {
+    "district": "UMARIYA",
+    "state": "MADHYA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UNA",
+    "state": "HIMACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "UNAKOTI",
+    "state": "TRIPURA",
+    "risk": "LOW"
+  },
+  {
+    "district": "UNNAO",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UPPER DIBANG VALLEY",
+    "state": "ARUNACHAL PRADESH",
+    "risk": "LOW"
+  },
+  {
+    "district": "UTTAR DINAJPUR",
+    "state": "WEST BENGAL",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UTTAR KANNADA",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "UTTARKASHI",
+    "state": "UTTARAKHAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "VADODARA COMMR.",
+    "state": "GUJARAT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VADODARA RURAL",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "VAISHALI",
+    "state": "BIHAR",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VALSAD",
+    "state": "GUJARAT",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "VARANASI",
+    "state": "UTTAR PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "VELLORE",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VIDISHA",
+    "state": "MADHYA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VIJAYAWADA",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VIJAYAWADA CITY",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VILLUPURAM",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VILUPPURAM",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VIRUDHUNAGAR",
+    "state": "TAMIL NADU",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VISAKHA RURAL",
+    "state": "ANDHRA PRADESH",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "VISAKHAPATNAM",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "VIZIANAGARAM",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WARANGAL",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WARANGAL URBAN",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WARDHA",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WASHIM",
+    "state": "MAHARASHTRA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "WAYANADU",
+    "state": "KERALA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "WEST",
+    "state": "DELHI UT",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WEST",
+    "state": "SIKKIM",
+    "risk": "LOW"
+  },
+  {
+    "district": "WEST",
+    "state": "TRIPURA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "WEST GODAVARI",
+    "state": "ANDHRA PRADESH",
+    "risk": "HIGH"
+  },
+  {
+    "district": "WOKHA",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  },
+  {
+    "district": "YADGIRI",
+    "state": "KARNATAKA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "YAMUNANAGAR",
+    "state": "HARYANA",
+    "risk": "MEDIUM"
+  },
+  {
+    "district": "YAVATMAL",
+    "state": "MAHARASHTRA",
+    "risk": "HIGH"
+  },
+  {
+    "district": "ZUNHEBOTO",
+    "state": "NAGALAND",
+    "risk": "LOW"
+  }
+]

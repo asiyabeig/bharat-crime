@@ -1,0 +1,24 @@
+{
+  "features": [
+    "murder_rate",
+    "rape_rate",
+    "kidnap_rate",
+    "robbery_rate",
+    "theft_rate",
+    "violence_index",
+    "women_crime_index",
+    "property_crime_index",
+    "crime_trend",
+    "total_crime_rate"
+  ],
+  "xgb_accuracy": 100.0,
+  "rf_accuracy": 100.0,
+  "cv_mean": 99.25,
+  "cv_std": 0.91,
+  "total_districts": 784,
+  "total_states": 35,
+  "years_covered": "2001-2012",
+  "data_source": "National Crime Records Bureau, Government of India",
+  "p33_threshold": 1159.65,
+  "p66_threshold": 3139.49
+}
